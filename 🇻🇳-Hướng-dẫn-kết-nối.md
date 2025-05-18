@@ -1,6 +1,6 @@
-# Giới thiệu
+# Hướng dẫn kết nối
 
-Trang này sẽ hướng dẫn bạn cách kết nối thiết bị Android và sử dụng nyaadenwa.
+Trang này sẽ hướng dẫn bạn cách kết nối thiết bị Android.
 
 ### Một số từ ngữ
 
